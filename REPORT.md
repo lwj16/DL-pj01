@@ -1,5 +1,9 @@
 # Deep Learning HW-02 Report
 
+> Github Repo: [DL-pj01](https://github.com/lwj16/DL-pj01)
+>
+> Model Weights: [Google Drive Link](https://drive.google.com/drive/folders/1bKip_xIm_TLSHroJTyHZE0d06iGleHya?usp=drive_link)
+
 ---
 
 ## 1. MLP Baseline
